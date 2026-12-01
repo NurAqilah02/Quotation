@@ -15,8 +15,10 @@ Static quotation pages and a separate furniture-store prototype.
 ## Run locally
 
 Open `index.html` in a browser, or serve the project root with a local static
-file server and open the resulting local URL. PDF generation uses html2pdf.js
-from a CDN and therefore requires an internet connection.
+file server and open the resulting local URL. PDF downloads use html2pdf.js from
+a CDN and require an internet connection. If PDF generation or downloading
+fails, the quotation page opens the browser print dialog so you can choose
+"Save as PDF".
 
 The furniture-store prototype can be opened separately at
 `prototypes/furniture-store/index.html`.

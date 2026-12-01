@@ -635,6 +635,7 @@
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="../scripts/quotation-pdf.js"></script>
     <script>
         // Set today's date as default
         document.getElementById('quotation-date').valueAsDate = new Date();
@@ -728,80 +729,74 @@
             document.getElementById('grand-total').textContent = `RM${grandTotal.toFixed(2)}`;
         }
 
-        function generatePDF() {
-            // Add PDF mode class to remove all borders
+        async function generatePDF() {
             const element = document.getElementById('quotation-content');
-            element.classList.add('pdf-mode');
-            
-            // Hide buttons before generating PDF
             const addBtn = document.querySelector('.add-item-btn');
             const deleteButtons = document.querySelectorAll('.btn-remove');
             const actionColumns = document.querySelectorAll('.action-column');
-            
-            // Store original display values
             const addBtnDisplay = addBtn ? addBtn.style.display : '';
             const deleteBtnDisplays = Array.from(deleteButtons).map(btn => btn.style.display);
             const actionColDisplays = Array.from(actionColumns).map(col => col.style.display);
-            
-            // Hide elements
-            if (addBtn) addBtn.style.display = 'none';
-            deleteButtons.forEach(btn => btn.style.display = 'none');
-            actionColumns.forEach(col => col.style.display = 'none');
-            
-            // Wait a bit to ensure styles are applied before generating PDF
-            setTimeout(() => {
-                // Hide empty customer fields
-                const fieldsToHide = [];
-                const customerFields = [
-                    { id: 'customer-name', rowId: 'customer-name-row' },
-                    { id: 'customer-address1', rowId: 'customer-address1-row' },
-                    { id: 'customer-address2', rowId: 'customer-address2-row' },
-                    { id: 'customer-address3', rowId: 'customer-address3-row' },
-                    { id: 'customer-address4', rowId: 'customer-address4-row' }
-                ];
-                
+            const fieldsToRestore = [];
+            const customerFields = [
+                { id: 'customer-name', rowId: 'customer-name-row' },
+                { id: 'customer-address1', rowId: 'customer-address1-row' },
+                { id: 'customer-address2', rowId: 'customer-address2-row' },
+                { id: 'customer-address3', rowId: 'customer-address3-row' },
+                { id: 'customer-address4', rowId: 'customer-address4-row' }
+            ];
+            let customerSection;
+            let customerSectionDisplay;
+
+            try {
+                element.classList.add('pdf-mode');
+                if (addBtn) addBtn.style.display = 'none';
+                deleteButtons.forEach(btn => btn.style.display = 'none');
+                actionColumns.forEach(col => col.style.display = 'none');
+
                 customerFields.forEach(field => {
                     const input = document.getElementById(field.id);
                     const row = document.getElementById(field.rowId);
                     if (input && row && !input.value.trim()) {
+                        fieldsToRestore.push({ element: row, display: row.style.display });
                         row.style.display = 'none';
-                        fieldsToHide.push(row);
                     }
                 });
-                
-                // Hide entire customer section if all fields are empty
+
                 const allEmpty = customerFields.every(field => {
                     const input = document.getElementById(field.id);
                     return !input || !input.value.trim();
                 });
-                
-                const customerSection = document.querySelector('.customer-section');
+                customerSection = document.querySelector('.customer-section');
                 if (allEmpty && customerSection) {
+                    customerSectionDisplay = customerSection.style.display;
                     customerSection.style.display = 'none';
-                    fieldsToHide.push(customerSection);
                 }
-                
-                const opt = {
+
+                const options = {
                     margin: [5, 5, 5, 5],
                     filename: `Quotation_Rakibah_Enterprise_${document.getElementById('quotation-date').value || 'draft'}.pdf`,
                     image: { type: 'jpeg', quality: 0.98 },
                     html2canvas: { scale: 2, useCORS: true },
                     jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
                 };
-
-                html2pdf().set(opt).from(element).save().then(() => {
-                    // Remove PDF mode class after generation
-                    element.classList.remove('pdf-mode');
-                    // Restore button displays
-                    if (addBtn) addBtn.style.display = addBtnDisplay;
-                    deleteButtons.forEach((btn, i) => btn.style.display = deleteBtnDisplays[i]);
-                    actionColumns.forEach((col, i) => col.style.display = actionColDisplays[i]);
-                    // Restore hidden fields
-                    fieldsToHide.forEach(row => {
-                        row.style.display = '';
-                    });
+                await downloadQuotationPdf(element, options);
+            } catch (error) {
+                console.error('Unable to download Rakibah quotation PDF:', error);
+                alert('PDF download failed. Check your internet connection, then try again. You can also use Print and choose Save as PDF.');
+                window.print();
+            } finally {
+                element.classList.remove('pdf-mode');
+                if (addBtn) addBtn.style.display = addBtnDisplay;
+                deleteButtons.forEach((btn, index) => btn.style.display = deleteBtnDisplays[index]);
+                actionColumns.forEach((col, index) => col.style.display = actionColDisplays[index]);
+                fieldsToRestore.forEach(({ element: field, display }) => {
+                    field.style.display = display;
                 });
-            }, 100);
+                if (customerSection && customerSectionDisplay !== undefined) {
+                    customerSection.style.display = customerSectionDisplay;
+                }
+            }
         }
 
         function saveData() {
