@@ -531,6 +531,180 @@
     .items-table-wrap {
         -webkit-overflow-scrolling: touch;
     }
+
+    #quotation-content.pdf-mode {
+        padding: 10px !important;
+    }
+
+    #quotation-content.pdf-mode .header {
+        gap: 10px !important;
+        margin: 0 0 10px !important;
+        padding: 8px 0 !important;
+    }
+
+    #quotation-content.pdf-mode .logo {
+        width: 64px !important;
+        height: 64px !important;
+        flex-basis: 64px !important;
+    }
+
+    #quotation-content.pdf-mode .company-name {
+        margin: 0 0 5px !important;
+        font-size: 18px !important;
+        letter-spacing: 0 !important;
+    }
+
+    #quotation-content.pdf-mode .company-name img {
+        width: min(100%, 250px) !important;
+        max-height: 48px !important;
+        margin: 0 auto 4px !important;
+        object-fit: contain !important;
+    }
+
+    #quotation-content.pdf-mode .company-tagline {
+        margin: 0 0 5px !important;
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+        letter-spacing: 0 !important;
+    }
+
+    #quotation-content.pdf-mode .company-info {
+        margin: 0 0 8px !important;
+        padding: 8px !important;
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+    }
+
+    #quotation-content.pdf-mode .company-details {
+        gap: 4px !important;
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+    }
+
+    #quotation-content.pdf-mode .detail-item {
+        font-size: 10px !important;
+    }
+
+    #quotation-content.pdf-mode .quotation-date {
+        margin: 0 0 8px !important;
+        padding: 6px 8px !important;
+        font-size: 10px !important;
+    }
+
+    #quotation-content.pdf-mode .quotation-info {
+        gap: 8px !important;
+        margin: 0 0 8px !important;
+    }
+
+    #quotation-content.pdf-mode .info-box {
+        padding: 8px !important;
+    }
+
+    #quotation-content.pdf-mode .info-title {
+        margin-bottom: 4px !important;
+        font-size: 10px !important;
+    }
+
+    #quotation-content.pdf-mode .info-content {
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+    }
+
+    #quotation-content.pdf-mode .customer-section {
+        margin: 0 0 8px !important;
+        padding: 8px !important;
+    }
+
+    #quotation-content.pdf-mode .customer-title {
+        margin: 0 0 4px !important;
+        font-size: 11px !important;
+    }
+
+    #quotation-content.pdf-mode .customer-details {
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+    }
+
+    #quotation-content.pdf-mode .editable-field {
+        min-height: 20px !important;
+        padding: 1px 3px !important;
+        font-size: 10px !important;
+        line-height: 1.15 !important;
+    }
+
+    #quotation-content.pdf-mode .items-table {
+        margin: 0 !important;
+    }
+
+    #quotation-content.pdf-mode .items-table th,
+    #quotation-content.pdf-mode .items-table td {
+        padding: 3px !important;
+        font-size: 10px !important;
+        line-height: 1.1 !important;
+    }
+
+    #quotation-content.pdf-mode .items-table input {
+        min-height: 18px !important;
+        height: 18px !important;
+        padding: 1px 2px !important;
+        font-size: 10px !important;
+    }
+
+    #quotation-content.pdf-mode .items-table-wrap {
+        overflow: visible !important;
+    }
+
+    #quotation-content.pdf-mode .add-item-btn {
+        display: none !important;
+    }
+
+    #quotation-content.pdf-mode .total-section {
+        margin: 8px 0 !important;
+        padding: 8px !important;
+        font-size: 11px !important;
+    }
+
+    #quotation-content.pdf-mode .total-row {
+        padding: 3px 0 !important;
+        font-size: 10px !important;
+    }
+
+    #quotation-content.pdf-mode .grand-total {
+        margin-top: 3px !important;
+        padding-top: 4px !important;
+        font-size: 15px !important;
+    }
+
+    #quotation-content.pdf-mode .signature-section {
+        gap: 12px !important;
+        margin: 8px 0 0 !important;
+        padding: 4px 0 0 !important;
+    }
+
+    #quotation-content.pdf-mode .signature-image {
+        height: 50px !important;
+        margin: 4px auto !important;
+    }
+
+    #quotation-content.pdf-mode .signature-image img {
+        width: auto !important;
+        max-height: 50px !important;
+    }
+
+    #quotation-content.pdf-mode .signature-line {
+        margin: 12px 10px 4px !important;
+    }
+
+    #quotation-content.pdf-mode .signature-details {
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+    }
+
+    #quotation-content.pdf-mode .napoh-signature {
+        width: 140px !important;
+        height: auto !important;
+        margin: 0 auto !important;
+    }
 }
 
 @media print {

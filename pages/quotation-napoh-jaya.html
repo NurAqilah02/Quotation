@@ -567,6 +567,7 @@
         }
 
         async function generatePDF() {
+            const element = document.getElementById('quotation-content');
             const addBtn = document.querySelector('.add-item-btn');
             const deleteButtons = document.querySelectorAll('.btn-danger');
             const actionColumns = document.querySelectorAll('.action-column');
@@ -575,10 +576,10 @@
             const actionColDisplays = Array.from(actionColumns).map(col => col.style.display);
 
             try {
+                element.classList.add('pdf-mode');
                 if (addBtn) addBtn.style.display = 'none';
                 deleteButtons.forEach(btn => btn.style.display = 'none');
                 actionColumns.forEach(col => col.style.display = 'none');
-                const element = document.getElementById('quotation-content');
                 const options = {
                     margin: [5, 5, 5, 5],
                     filename: `Quotation_Napoh_Jaya_${document.getElementById('quotation-date').value || 'draft'}.pdf`,
@@ -592,6 +593,7 @@
                 alert('PDF download failed. Check your internet connection, then try again. You can also use Print and choose Save as PDF.');
                 window.print();
             } finally {
+                element.classList.remove('pdf-mode');
                 if (addBtn) addBtn.style.display = addBtnDisplay;
                 deleteButtons.forEach((btn, index) => btn.style.display = deleteBtnDisplays[index]);
                 actionColumns.forEach((col, index) => col.style.display = actionColDisplays[index]);
