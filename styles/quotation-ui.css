@@ -1,0 +1,540 @@
+@media screen {
+    body {
+        min-height: 100vh;
+        padding: 28px 18px;
+        background: #f3f6fa;
+        color: #1d2938;
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body.theme-rakibah {
+        --brand: #174b7a;
+        --brand-dark: #0c3156;
+        --brand-soft: #edf4fa;
+        --brand-border: #d7e4ef;
+    }
+
+    body.theme-nz {
+        --brand: #176b83;
+        --brand-dark: #104c60;
+        --brand-soft: #eaf5f7;
+        --brand-border: #d0e7eb;
+    }
+
+    body.theme-napoh {
+        --brand: #17633d;
+        --brand-dark: #10452b;
+        --brand-soft: #edf6f0;
+        --brand-border: #d5e8dc;
+    }
+
+    .container {
+        max-width: 1080px;
+        border: 1px solid #e3e9ef;
+        border-radius: 18px;
+        background: #fff;
+        box-shadow: 0 18px 48px rgba(27, 43, 61, .09);
+    }
+
+    .company-nav {
+        display: flex !important;
+        min-height: 64px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px !important;
+        padding: 12px 22px !important;
+        border-bottom: 1px solid #e7ecf1 !important;
+        background: #fff !important;
+    }
+
+    .nav-back,
+    .nav-link {
+        display: inline-flex;
+        min-height: 36px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9px;
+        color: #526174;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background .16s ease, color .16s ease;
+    }
+
+    .nav-back {
+        flex: 0 0 auto;
+        padding: 0 10px;
+        color: var(--brand);
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 4px;
+    }
+
+    .nav-link {
+        padding: 0 11px;
+    }
+
+    .nav-back:hover,
+    .nav-link:hover {
+        background: #f1f5f8;
+        color: var(--brand-dark);
+    }
+
+    .nav-link[aria-current="page"] {
+        background: var(--brand-soft);
+        color: var(--brand-dark);
+    }
+
+    .nav-back:focus-visible,
+    .nav-link:focus-visible,
+    .btn:focus-visible,
+    .btn-danger:focus-visible,
+    .btn-remove:focus-visible,
+    .btn-add:focus-visible,
+    .signature-image:focus-visible,
+    .logo:focus-visible {
+        outline: 3px solid var(--brand-border);
+        outline-offset: 2px;
+    }
+
+    .toolbar {
+        display: flex;
+        min-height: 62px;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 9px;
+        padding: 11px 22px;
+        border-bottom: 1px solid #e7ecf1;
+        background: #fff;
+    }
+
+    .btn,
+    .btn-success,
+    .btn-info,
+    .btn-add {
+        min-height: 40px;
+        padding: 9px 16px;
+        border: 1px solid var(--brand);
+        border-radius: 9px;
+        background: var(--brand);
+        color: #fff;
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 650;
+        box-shadow: none;
+        transition: background .16s ease, border-color .16s ease, transform .16s ease;
+    }
+
+    .btn:hover,
+    .btn-success:hover,
+    .btn-info:hover,
+    .btn-add:hover {
+        transform: translateY(-1px);
+        border-color: var(--brand-dark);
+        background: var(--brand-dark);
+        box-shadow: none;
+    }
+
+    .btn.btn-secondary {
+        border-color: var(--brand-border);
+        background: var(--brand-soft);
+        color: var(--brand-dark);
+    }
+
+    .btn.btn-secondary:hover {
+        border-color: var(--brand);
+        background: #fff;
+    }
+
+    #quotation-content {
+        padding: clamp(24px, 5vw, 56px);
+        background: #fff;
+    }
+
+    .header {
+        border-color: var(--brand-border) !important;
+    }
+
+    body.theme-rakibah .header {
+        gap: 25px;
+        margin-bottom: 26px;
+        padding-bottom: 22px;
+        border-bottom: 2px solid var(--brand) !important;
+    }
+
+    body.theme-rakibah .logo {
+        width: 108px;
+        height: 108px;
+        flex: 0 0 108px;
+        border: 1px solid var(--brand-border);
+        border-radius: 16px;
+        background: #fff;
+    }
+
+    body.theme-rakibah .company-name {
+        max-width: 100%;
+        margin-bottom: 9px;
+        color: var(--brand-dark);
+        font-size: 24px;
+        letter-spacing: 0;
+    }
+
+    body.theme-rakibah .company-name img {
+        width: min(100%, 340px);
+        max-height: 50px;
+        object-fit: contain;
+    }
+
+    body.theme-rakibah .company-details {
+        color: #48586a;
+        font-size: 12px;
+        line-height: 1.65;
+    }
+
+    body.theme-nz .header {
+        margin-bottom: 28px;
+        padding: 10px 0 24px;
+        border: 0;
+        border-bottom: 2px solid var(--brand);
+        text-align: left;
+    }
+
+    body.theme-nz .company-name {
+        color: var(--brand);
+        font-size: 30px;
+        letter-spacing: -.5px;
+    }
+
+    body.theme-nz .company-tagline {
+        color: #647587;
+    }
+
+    body.theme-nz .company-details {
+        max-width: 480px;
+        margin: 0 auto 0 0;
+        color: #536274;
+    }
+
+    body.theme-napoh .header {
+        margin: 0 0 18px;
+        padding: 30px 34px;
+        border: 0;
+        border-radius: 14px;
+        background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+        color: #fff;
+        text-align: left;
+    }
+
+    body.theme-napoh .header::before {
+        display: none;
+    }
+
+    body.theme-napoh .company-name {
+        position: relative;
+        z-index: 1;
+        margin-bottom: 6px;
+        font-size: 30px;
+        letter-spacing: -.4px;
+        text-shadow: none;
+    }
+
+    body.theme-napoh .company-tagline {
+        position: relative;
+        z-index: 1;
+        font-size: 13px;
+        letter-spacing: .3px;
+    }
+
+    body.theme-napoh .company-info {
+        margin-bottom: 20px;
+        border: 1px solid #e5ebef;
+        border-radius: 12px;
+        border-bottom: 1px solid #e5ebef;
+        background: #f8fafb;
+        color: #39495b;
+    }
+
+    body.theme-napoh .detail-item strong {
+        color: var(--brand);
+    }
+
+    body.theme-napoh #quotation-content {
+        padding: 26px;
+    }
+
+    body.theme-napoh .content {
+        padding: 0;
+    }
+
+    .quotation-date {
+        border-radius: 9px;
+    }
+
+    body.theme-rakibah .quotation-date {
+        color: #526174;
+    }
+
+    body.theme-nz .info-box,
+    body.theme-napoh .quotation-date {
+        border-color: var(--brand-border);
+        background: var(--brand-soft);
+        color: var(--brand-dark);
+        box-shadow: none;
+    }
+
+    body.theme-napoh input[type="date"] {
+        color: #1d2938;
+    }
+
+    .customer-section {
+        border-color: var(--brand) !important;
+        border-radius: 11px;
+        background: #f7f9fb;
+    }
+
+    .customer-title,
+    .info-title {
+        color: var(--brand-dark);
+    }
+
+    .editable-field,
+    .items-table input {
+        min-height: 34px;
+        border: 1px solid #dce4ec;
+        border-radius: 7px;
+        background: #fff;
+        color: #1d2938;
+        font-family: inherit;
+        transition: border-color .16s ease, box-shadow .16s ease, background .16s ease;
+    }
+
+    .editable-field:focus,
+    .items-table input:focus {
+        outline: none;
+        border-color: var(--brand);
+        background: #fff;
+        box-shadow: 0 0 0 3px rgba(23, 75, 122, .12);
+    }
+
+    .items-table-wrap {
+        max-width: 100%;
+        overflow-x: auto;
+        border: 1px solid #e1e7ed;
+        border-radius: 11px;
+    }
+
+    .items-table {
+        margin-bottom: 0;
+        border: 0;
+        box-shadow: none;
+    }
+
+    .items-table thead {
+        background: var(--brand) !important;
+    }
+
+    .items-table th {
+        padding: 13px 12px;
+        color: #fff;
+        font-size: 12px;
+        letter-spacing: .3px;
+    }
+
+    .items-table td {
+        padding: 9px 10px;
+        vertical-align: middle;
+    }
+
+    .items-table tbody tr:nth-child(even) {
+        background: #f8fafc;
+    }
+
+    .items-table tbody tr:hover {
+        background: var(--brand-soft);
+    }
+
+    .items-table input[readonly] {
+        background: #f3f6f8;
+        color: #425165;
+        font-weight: 600;
+    }
+
+    .btn-danger,
+    .btn-remove {
+        display: inline-flex;
+        width: 32px;
+        height: 32px;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        border: 0;
+        border-radius: 9px;
+        background: #fff1f0;
+        color: #b42318;
+        font-size: 16px;
+        font-weight: 700;
+        transition: background .16s ease, transform .16s ease;
+    }
+
+    .btn-danger:hover,
+    .btn-remove:hover {
+        transform: scale(1.04);
+        background: #ffe2df;
+    }
+
+    .total-section {
+        border-radius: 11px;
+        background: var(--brand) !important;
+        color: #fff;
+    }
+
+    body.theme-napoh .grand-total {
+        color: #fff;
+    }
+
+    body.theme-napoh .signature-section {
+        display: block;
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    body.theme-napoh .signature-box {
+        width: min(100%, 300px);
+        margin: 0 auto !important;
+    }
+
+    body.theme-napoh .napoh-signature {
+        display: block;
+        width: min(100%, 220px);
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .signature-section {
+        border-color: #e1e7ed;
+    }
+
+    .signature-line {
+        border-color: var(--brand);
+    }
+
+    .signature-image {
+        border: 1px dashed #cbd6e0;
+        border-radius: 10px;
+        background: #fbfcfd;
+    }
+
+    .signature-image:hover {
+        border-color: var(--brand);
+        background: var(--brand-soft);
+    }
+}
+
+@media screen and (max-width: 760px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        border-radius: 14px;
+    }
+
+    .company-nav {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 7px !important;
+        padding: 12px 14px !important;
+    }
+
+    .nav-links {
+        width: 100%;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding-bottom: 2px;
+    }
+
+    .nav-link {
+        flex: 0 0 auto;
+        padding: 0 9px;
+        font-size: 12px;
+    }
+
+    .toolbar {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        padding: 12px 14px;
+    }
+
+    #quotation-content {
+        padding: 24px 18px;
+    }
+
+    body.theme-rakibah .header {
+        flex-direction: column;
+        gap: 14px;
+        text-align: center;
+    }
+
+    body.theme-rakibah .logo {
+        width: 82px;
+        height: 82px;
+        flex-basis: 82px;
+    }
+
+    body.theme-rakibah .company-info {
+        width: 100%;
+    }
+
+    body.theme-rakibah .company-name {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    body.theme-rakibah .company-details {
+        max-width: 100%;
+    }
+
+    body.theme-nz .company-name {
+        font-size: 25px;
+    }
+
+    body.theme-napoh #quotation-content {
+        padding: 16px;
+    }
+
+    body.theme-napoh .header {
+        padding: 22px;
+    }
+
+    body.theme-napoh .company-name {
+        font-size: 24px;
+    }
+
+    body.theme-napoh .company-info {
+        padding: 18px;
+    }
+
+    body.theme-napoh .signature-section {
+        display: block;
+    }
+
+    body.theme-napoh .signature-box {
+        max-width: 360px;
+        margin: 0 auto !important;
+    }
+
+    .items-table-wrap {
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+@media print {
+    .items-table-wrap {
+        overflow: visible !important;
+    }
+}

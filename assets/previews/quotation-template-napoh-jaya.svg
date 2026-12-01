@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="460" viewBox="0 0 360 460">
+  <rect width="360" height="460" fill="#fff"/>
+  <text x="28" y="44" fill="#131b17" font-family="Arial,sans-serif" font-size="18" font-weight="700">QUOTATION</text>
+  <text x="28" y="70" fill="#17212f" font-family="Arial,sans-serif" font-size="8" font-weight="700">NAPOH JAYA ENTERPRISE</text>
+  <text x="28" y="84" fill="#687587" font-family="Arial,sans-serif" font-size="7">(AS 0319241-A)</text>
+  <text x="28" y="97" fill="#687587" font-family="Arial,sans-serif" font-size="7">CMA 2, KAMPUNG CERROK MOKKAN, MUKIM HOSBA</text>
+  <text x="226" y="83" fill="#17212f" font-family="Arial,sans-serif" font-size="7" font-weight="700">DATE: 16/11/2026</text>
+  <text x="28" y="133" fill="#17212f" font-family="Arial,sans-serif" font-size="8" font-weight="700">TO:</text>
+  <text x="84" y="133" fill="#17212f" font-family="Arial,sans-serif" font-size="8" font-weight="700">GURU BESAR</text>
+  <text x="84" y="149" fill="#687587" font-family="Arial,sans-serif" font-size="7">SK KEB SERI GUNONG</text>
+  <text x="84" y="162" fill="#687587" font-family="Arial,sans-serif" font-size="7">JALAN GUNONG KERIANG</text>
+  <text x="84" y="175" fill="#687587" font-family="Arial,sans-serif" font-size="7">ALOR SETAR, KEDAH DARUL AMAN</text>
+  <rect x="25" y="201" width="310" height="22" fill="#14532d"/>
+  <text x="33" y="216" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="700">CODE</text>
+  <text x="82" y="216" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="700">ITEM DETAIL</text>
+  <text x="237" y="216" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="700">QTY</text>
+  <text x="277" y="216" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="700">TOTAL</text>
+  <g stroke="#17212f" stroke-width="1" fill="#fff">
+    <rect x="25" y="223" width="310" height="25"/>
+    <rect x="25" y="248" width="310" height="25"/>
+    <path d="M66 223v50M226 223v50M265 223v50"/>
+  </g>
+  <g fill="#283443" font-family="Arial,sans-serif" font-size="7">
+    <text x="42" y="239">1</text><text x="78" y="239">BOOKCASE</text><text x="242" y="239">1</text><text x="281" y="239">RM298</text>
+    <text x="42" y="264">2</text><text x="78" y="264">OFFICE CHAIR</text><text x="242" y="264">2</text><text x="281" y="264">RM500</text>
+  </g>
+  <rect x="25" y="290" width="310" height="22" fill="#14532d"/>
+  <text x="34" y="305" fill="#fff" font-family="Arial,sans-serif" font-size="9" font-weight="700">TOTAL</text>
+  <text x="292" y="305" fill="#fff" font-family="Arial,sans-serif" font-size="8">RM798</text>
+</svg>
